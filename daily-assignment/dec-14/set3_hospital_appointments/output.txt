@@ -1,0 +1,8 @@
+1000 linear lookups ms: 487.73
+1000 binary lookups ms: 1.82
+Selection order: [{'urgency': 5, 'arrival': 1}, {'urgency': 3, 'arrival': 2}, {'urgency': 3, 'arrival': 1}] swaps: 1
+Quick order: [{'urgency': 5, 'arrival': 1}, {'urgency': 3, 'arrival': 2}, {'urgency': 3, 'arrival': 1}]
+Double bookings: [('P1', '9AM')]
+Token: walk-in-1 recent: patient-P1
+Maximum compatible appointments: 3
+Tests: PASS

@@ -1,0 +1,8 @@
+Hub BST height: 3 search H04: True
+Duplicate scans: [('PK1', 'H1')]
+Adjacency list: {'H1': ['H2', 'H3'], 'H2': ['H4'], 'H3': ['H4', 'H5'], 'H4': ['H6'], 'H5': ['H7'], 'H6': ['H8'], 'H7': ['H8'], 'H8': [], 'H9': ['H10'], 'H10': []}
+Fewest-hop route H1-H8: ['H1', 'H2', 'H4', 'H6', 'H8']
+Reachable from H1: ['H1', 'H2', 'H3', 'H4', 'H5', 'H6', 'H7', 'H8']
+Best 4-hour window: (3, [30, 40, 25, 35], 32.5)
+Palindrome route: False
+Tests: PASS

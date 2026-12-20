@@ -1,0 +1,2 @@
+Eight SQL reports are included: plan call minutes, over-limit subscribers, month revenue, invoices >15 days overdue, subscribers without usage, ARPU per circle, plan popularity, and top ten data users. With the sample data Bala exceeds the 20 GB plan limit. Esha has no usage. NULL values are excluded from SUM and AVG; COUNT(*) counts joined rows while COUNT(DataGB) counts only non-NULL usage values.
+MongoDB pipelines produce hourly data totals, average session length and session count by cell tower.

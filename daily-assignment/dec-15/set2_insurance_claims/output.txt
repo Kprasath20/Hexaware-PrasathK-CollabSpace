@@ -1,0 +1,6 @@
+BST inorder: [20, 30, 40, 50, 60, 70, 80] preorder: [50, 30, 20, 40, 70, 60, 80] postorder: [20, 40, 30, 60, 80, 70, 50] search 60: True
+Duplicate/near duplicate claims: ['C2']
+Shortest approval path: ['Registration', 'Assessment', 'Surveyor', 'Settlement'] reachable: ['Assessment', 'Registration', 'Settlement', 'Surveyor']
+Longest consecutive days >100: 3
+Merged regional claim IDs: [1, 2, 3, 4, 5, 6, 7, 8]
+Tests: PASS

@@ -1,0 +1,11 @@
+Binary 0 index 0 comparisons 31
+Binary 50000 index 50000 comparisons 31
+Binary 99999 index 99999 comparisons 33
+Binary 100001 index -1 comparisons 34
+Linear worst comparisons: 100000 Binary theoretical worst: 17
+Stable insertion: [1, 2, 3]
+Stable merge: [1, 2, 3]
+Duplicate postings: ['T2']
+Queue: case1 case2 Stack undo: adjustment
+Min/max divide: (2, 90)
+Tests: PASS

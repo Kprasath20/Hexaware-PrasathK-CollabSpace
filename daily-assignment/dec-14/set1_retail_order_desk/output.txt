@@ -1,0 +1,10 @@
+Search 50,000 rows (ms): linear=1.417 binary=0.010
+Sort timings: bubble(500)=6.945ms merge(10000)=15.234ms built-in(10000)=0.388ms
+Duplicate order IDs: [2]
+Undo: edit-B
+Dispatch: O1 O2
+Greedy 6 with [1,3,4]: [4, 1, 1] optimal: [3, 3]
+Tests: PASS
+
+
+Execution time differs due to hardware spec

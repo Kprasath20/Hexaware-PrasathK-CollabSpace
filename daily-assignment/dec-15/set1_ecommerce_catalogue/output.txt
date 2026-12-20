@@ -1,0 +1,8 @@
+BST inorder: ['Beauty', 'Books', 'Clothing', 'Electronics', 'Games', 'Garden', 'Grocery', 'Home', 'Music', 'Office', 'Phones', 'Shoes', 'Sports', 'Toys', 'Travel']
+Search Phones: True
+Chained hash buckets: [['SKU-10', 'SKU-17'], [], [], [], [], ['SKU-24'], []]
+Deployment order: ['cart', 'pricing', 'inventory', 'payment', 'shipping'] cycle: False
+Circular dependency detected: True
+Busiest 3-hour window: (6, [106, 107, 108], 107.0)
+Gift-card pairs: [(10, 60), (20, 50), (30, 40)]
+Tests: PASS
