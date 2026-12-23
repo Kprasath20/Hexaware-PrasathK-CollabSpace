@@ -1,0 +1,6 @@
+﻿Story_ID,Story,Points,DoR_Check,Acceptance_Criteria,Decision
+AIR-01,Retrieve booking and passenger details,5,"User outcome, API contract, test booking and access rules confirmed; estimated",Correct booking loads for authenticated passenger; invalid booking shows safe error,Select
+AIR-02,Validate check-in eligibility,5,Eligibility rules and time-window cases documented; test data ready,Eligible booking proceeds; ineligible booking receives reason; boundary cases tested,Select
+AIR-03,Display seat map and select standard seat,8,"Seat-map API contract, availability rules and UX agreed; dependency identified",Available seat can be selected; unavailable seat cannot be confirmed; selection persists,Select
+AIR-04,Generate boarding pass and confirmation,6,Required passenger/flight fields and output format agreed; test cases ready,Successful check-in produces confirmation and boarding pass with correct details,Select
+AIR-05,Purchase seat upgrade,8,Payment sandbox unavailable; end-to-end payment acceptance cannot be verified,Upgrade charged once and seat updated only after confirmed payment,Defer / not in forecast

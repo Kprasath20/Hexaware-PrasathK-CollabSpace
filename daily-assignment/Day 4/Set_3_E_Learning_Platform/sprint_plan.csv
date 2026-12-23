@@ -1,0 +1,6 @@
+﻿Story_ID,Story,Points,Acceptance_Criteria,Planned_Result
+EL-01,Browse course catalogue,5,Learner can search/filter published courses and open course details,Selected
+EL-02,Enrol in a course,8,Eligible learner enrols once and sees confirmation,Selected
+EL-03,Track lesson progress,8,Completed lessons persist and progress percentage is accurate,Selected
+EL-04,Attempt quiz and view score,5,Quiz submission is recorded and score is displayed according to rules,Selected
+EL-05,View learner dashboard summary,4,Dashboard shows enrolled courses and current progress,Selected

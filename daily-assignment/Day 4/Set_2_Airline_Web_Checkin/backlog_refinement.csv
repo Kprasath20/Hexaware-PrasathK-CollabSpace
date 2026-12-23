@@ -1,0 +1,6 @@
+﻿Priority,Story,Original_Size,Refined_Split,New_Estimate_Points,Notes
+1,Manage booking changes,Oversized: 21 (sample),View eligible booking changes,5,Read-only list with clear eligibility
+1,Manage booking changes,Oversized: 21 (sample),Change passenger contact details,3,Separate validation and confirmation
+1,Manage booking changes,Oversized: 21 (sample),Change seat on an existing booking,5,Standard seat changes only; payment upgrade separate
+2,Send check-in notifications,8 (sample),Email check-in confirmation,3,Template and delivery status
+3,Purchase seat upgrade,8 (sample),Payment authorization and upgrade confirmation,8,Retain dependency on payment sandbox; clarify idempotency and failure handling

@@ -1,0 +1,15 @@
+﻿Story_ID,User_Story,Story_Points,Task,Estimate_Hours,Owner_Role,Acceptance/Completion Evidence
+WAL-01,"As a customer, I can view my wallet balance.",3,Implement balance retrieval service/API,5,Backend,Returns current available balance for authenticated user
+WAL-01,"As a customer, I can view my wallet balance.",3,Build wallet balance UI and API integration,4,Frontend,Balance displayed with loading and error states
+WAL-01,"As a customer, I can view my wallet balance.",3,Add unit/API tests and review,3,QA/Developer,Automated tests pass; peer review approved
+WAL-02,"As a customer, I can view recent wallet transactions.",5,Design transaction response and pagination,3,Backend,Response contract documented and agreed
+WAL-02,"As a customer, I can view recent wallet transactions.",5,Implement transaction-history API,7,Backend,"Correct user-scoped, ordered transaction list"
+WAL-02,"As a customer, I can view recent wallet transactions.",5,Build transaction list UI,5,Frontend,Transactions and empty state displayed
+WAL-02,"As a customer, I can view recent wallet transactions.",5,"Test pagination, access control and errors",4,QA,Test cases pass; no cross-user data exposure
+WAL-03,"As a customer, I can add money to my wallet.",8,Integrate payment-provider sandbox,6,Backend,Payment initiation and callback verified
+WAL-03,"As a customer, I can add money to my wallet.",8,Implement wallet-credit transaction logic,8,Backend,Idempotent credit after verified payment
+WAL-03,"As a customer, I can add money to my wallet.",8,Build add-money screen and status handling,6,Frontend,"Success, pending and failure states handled"
+WAL-03,"As a customer, I can add money to my wallet.",8,Add integration tests and security checks,5,QA/Developer,Duplicate callback and invalid amount tests pass
+WAL-04,"As a customer, I can pay using my wallet.",7,Implement wallet debit and balance validation,6,Backend,Insufficient balance rejected; debit atomic
+WAL-04,"As a customer, I can pay using my wallet.",7,Integrate checkout with wallet payment,4,Frontend,Customer can select wallet at checkout
+WAL-04,"As a customer, I can pay using my wallet.",7,"Test payment, rollback and audit trail",4,QA,Success/failure paths and audit record verified

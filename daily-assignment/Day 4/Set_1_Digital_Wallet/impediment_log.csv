@@ -1,0 +1,4 @@
+﻿ID,Description,Impact,Owner,Escalation_Path,Expected_Resolution,Status
+IMP-01,API response fields awaiting Product Owner confirmation,May delay transaction-history integration,Product Owner,Developer → Scrum Master facilitates → Product Owner,Before transaction API implementation is finalized,Open
+IMP-02,Shared test environment does not yet contain latest backend endpoint,Frontend integration blocked,Backend Lead,Developer → Scrum Master → Engineering/Environment owner,Within 1 working day,Open
+IMP-03,No funded test wallets available,QA cannot validate add-money/payment scenarios,QA Lead,QA → Scrum Master → Test environment owner,By Sprint Day 3,Open

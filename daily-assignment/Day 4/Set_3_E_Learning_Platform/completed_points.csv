@@ -1,0 +1,6 @@
+﻿Story_ID,Story,Story_Points,Completion_Status,Points_Counting_Toward_Velocity,Reason
+EL-01,Browse course catalogue,5,Done,5,Meets Definition of Done and accepted
+EL-02,Enrol in a course,8,Done,8,Meets Definition of Done and accepted
+EL-03,Track lesson progress,8,Done,8,Meets Definition of Done and accepted
+EL-04,Attempt quiz and view score,5,Done,5,Meets Definition of Done and accepted
+EL-05,View learner dashboard summary,5,80% complete – Not Done,0,Not accepted as Done; incomplete work earns no velocity points
